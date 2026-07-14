@@ -1,0 +1,18 @@
+# Core REST API Backend
+fastapi==0.139.0
+uvicorn==0.51.0
+motor==3.7.1
+dnspython==2.8.0
+
+# Inference & Image Processing
+opencv-python==5.0.0.93
+numpy==2.5.1
+ultralytics==8.4.95
+
+# Database & External Services
+pymongo==4.17.0
+python-dotenv==1.2.2
+twilio==9.10.9
+
+# Testing
+pytest==8.3.4
